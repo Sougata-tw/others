@@ -1,0 +1,21 @@
+import React from "react";
+
+export default function Modal({ isOpen, onClose, children,onSubmit }) {
+  if (!isOpen) return null; 
+    return (
+      <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+        <div className="bg-white rounded-lg p-6 max-w-md w-full">
+          <button
+            onClick={onClose}
+            className="absolute top-4 right-4 text-gray-500 hover:text-gray-700"
+          >
+            &times;
+          </button>
+          {children}
+            <div className="flex justify-end mt-4">
+                <button onClick={onSubmit} className="bg-indigo-600 text-white px-4 py-2 rounded">Create</button>
+            </div>
+        </div>
+      </div>
+    );
+}

@@ -1,0 +1,7 @@
+This ia a new file,
+where we have to write something.
+But what to write, the thought process,
+that comes in my mind are not exprssable due
+to less of words.This is a task given in 
+Python cource. Here I have to find out the line number of
+a given word, i.e. its first occurence.
